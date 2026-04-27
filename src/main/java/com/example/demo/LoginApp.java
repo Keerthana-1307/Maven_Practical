@@ -33,7 +33,7 @@ public class LoginApp {
     public String handleLogin(@RequestParam String username,
                               @RequestParam String password) {
         if (VALID_USERNAME.equals(username) && VALID_PASSWORD.equals(password)) {
-            return "<h2 style='color:green'>✅ Login Successful! Welcome, " + username + ".</h2>"
+            return "<h2 style='color:green'>✅ Login Successful! " + username + ".</h2>"
                  + "<a href='/login'>Go Back</a>";
         } else {
             return "<h2 style='color:red'>❌ Login Failed! Invalid username or password.</h2>"
